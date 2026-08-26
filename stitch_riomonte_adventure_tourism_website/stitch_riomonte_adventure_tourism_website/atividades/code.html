@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RioMonte - Atividades</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1c1c16",
+                        "secondary-fixed": "#ffdbcc",
+                        "surface-container": "#ffe9e5",
+                        "surface-container-high": "#ffe2dd",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#422a26",
+                        "inverse-primary": "#a1d494",
+                        "primary-fixed-dim": "#a1d494",
+                        "surface-container-low": "#fff0ee",
+                        "surface-tint": "#3b6934",
+                        "primary-container": "#2d5a27",
+                        "on-secondary-fixed": "#351000",
+                        "on-secondary-container": "#5f2200",
+                        "primary": "#154212",
+                        "error-container": "#ffdad6",
+                        "background": "#fff8f6",
+                        "on-primary-container": "#9dd090",
+                        "primary-fixed": "#bcf0ae",
+                        "surface-variant": "#ffdad4",
+                        "tertiary": "#3a3933",
+                        "tertiary-fixed-dim": "#c9c6bd",
+                        "on-primary-fixed-variant": "#23501e",
+                        "on-secondary-fixed-variant": "#7b2f00",
+                        "on-primary-fixed": "#002201",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fff8f6",
+                        "on-surface-variant": "#42493e",
+                        "secondary-fixed-dim": "#ffb694",
+                        "outline-variant": "#c2c9bb",
+                        "surface-container-highest": "#ffdad4",
+                        "on-tertiary-fixed-variant": "#484740",
+                        "error": "#ba1a1a",
+                        "outline": "#72796e",
+                        "on-tertiary-container": "#c5c2b9",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fff8f6",
+                        "tertiary-fixed": "#e5e2d9",
+                        "tertiary-container": "#515049",
+                        "on-background": "#2b1613",
+                        "secondary-container": "#ff7528",
+                        "secondary": "#a14000",
+                        "inverse-on-surface": "#ffedea",
+                        "on-surface": "#2b1613",
+                        "surface-dim": "#f8d1cb",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card-top": "24px"
+                    },
+                    "spacing": {
+                        "stack-md": "32px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "12px",
+                        "gutter": "24px",
+                        "stack-lg": "64px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"],
+                        "label-bold": ["Hanken Grotesk"],
+                        "caption": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["56px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.1", "fontWeight": "800" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }]
+                    },
+                    "boxShadow": {
+                        "ambient": "0px 4px 20px rgba(62, 39, 35, 0.05)",
+                        "ambient-hover": "0px 12px 30px rgba(62, 39, 35, 0.12)"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden pt-24 pb-16 min-h-screen flex flex-col">
+<!-- Mobile Menu Overlay (Hidden by default) -->
+<div class="fixed inset-0 bg-on-surface/20 z-[60] hidden opacity-0 transition-opacity duration-300" id="mobile-menu-overlay">
+<!-- NavigationDrawer Component -->
+<nav class="h-full w-72 rounded-r-xl bg-surface dark:bg-surface-dim shadow-xl flex flex-col py-stack-md transform -translate-x-full transition-transform duration-300" id="drawer">
+<div class="px-gutter mb-8 flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm font-bold text-secondary">RioMonte Aventura</span>
+<button class="p-2 text-on-surface hover:text-secondary rounded-full hover:bg-surface-container transition-colors" id="close-menu">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-1 flex flex-col gap-2">
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all hover:bg-surface-container-highest font-label-bold text-label-bold active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+                    Início
+                </a>
+<a class="bg-secondary-container text-on-secondary-container rounded-full mx-2 px-4 py-3 flex items-center gap-4 font-label-bold text-label-bold active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined">landscape</span>
+                    Atividades
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all hover:bg-surface-container-highest font-label-bold text-label-bold active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined">info</span>
+                    Sobre nós
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all hover:bg-surface-container-highest font-label-bold text-label-bold active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined">gpp_good</span>
+                    Segurança
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all hover:bg-surface-container-highest font-label-bold text-label-bold active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined">mail</span>
+                    Contato
+                </a>
+</div>
+</nav>
+</div>
+<!-- TopAppBar Component -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-stack-lg py-stack-sm max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 text-primary hover:bg-surface-container-low rounded-full transition-colors" id="open-menu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2 text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-headline-md text-headline-md font-bold text-secondary dark:text-secondary-fixed">RioMonte</span>
+</div>
+</div>
+<!-- Desktop Nav Cluster -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-bold text-label-bold text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors py-2 px-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high rounded-md" href="#">Início</a>
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed font-bold border-b-2 border-secondary py-2 px-1" href="#">Atividades</a>
+<a class="font-label-bold text-label-bold text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors py-2 px-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high rounded-md" href="#">Sobre nós</a>
+<a class="font-label-bold text-label-bold text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors py-2 px-1 hover:bg-surface-container-low dark:hover:bg-surface-container-high rounded-md" href="#">Segurança</a>
+</nav>
+<button class="bg-secondary text-on-secondary font-label-bold text-label-bold py-2 px-6 rounded-lg hover:brightness-90 transition-all active:scale-95 duration-200">
+                Reservar
+            </button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 max-w-container-max mx-auto w-full px-margin-mobile md:px-stack-lg py-stack-md">
+<!-- Page Header -->
+<div class="mb-stack-lg text-center max-w-3xl mx-auto">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Escolha Sua Aventura</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Experiências radicais com máxima segurança. Encontre a atividade perfeita para o seu nível de adrenalina na RioMonte.</p>
+</div>
+<!-- Activities Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Rafting Card -->
+<div class="bg-white rounded-[24px] shadow-ambient hover:shadow-ambient-hover transform hover:scale-[1.02] transition-all duration-300 flex flex-col group overflow-hidden border border-surface-container">
+<div class="relative h-64 w-full overflow-hidden rounded-t-card-top">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Action shot of a group of people white water rafting down a fast-flowing river. The water is churning white and blue, splashing around a yellow rubber raft. The participants are wearing bright red helmets and life jackets, intensely paddling. The background features lush green forested banks under bright daylight, conveying excitement and dynamic motion in a natural outdoor setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf_86uX0BSu_3AXXgg5ewlwNA7YgFS3MkHzAw5WbU-ehalcad2lHZyNTrfAloh-XPPz8Ew26AsdELiAhyheIiNZwKW3cB4Ohd_W2UJ0R0OeOh49BzBuCoBzOmRIcgZ6Paiiof2KDDgeMmO016iNEK7spHH-mALld9ewTBRyQ8dbKPYb9qnC02B72pQKf0NHXtqr8PCo64m0iLnzDS3o_AfJAC--HAKef6RBAabnjNkEkJXR1ViMCO7MQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-secondary text-white font-caption text-caption px-3 py-1 rounded-full uppercase tracking-wider font-bold">Hard</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-3 mb-3">
+<span class="text-3xl">🛶</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Rafting</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">Desça as corredeiras mais desafiadoras da região com nossa equipe de especialistas. Uma experiência em equipe cheia de adrenalina pura.</p>
+<button class="w-full bg-secondary text-white font-label-bold text-label-bold py-3 rounded-lg hover:brightness-90 transition-all flex justify-center items-center gap-2">
+                        Saiba mais
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Escalada Card -->
+<div class="bg-white rounded-[24px] shadow-ambient hover:shadow-ambient-hover transform hover:scale-[1.02] transition-all duration-300 flex flex-col group overflow-hidden border border-surface-container">
+<div class="relative h-64 w-full overflow-hidden rounded-t-card-top">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A highly detailed shot of a rock climber scaling a vertical stone face. The climber is wearing a harness, helmet, and climbing shoes, gripping tiny crevices in the rough, sunlit rock. The perspective is looking slightly up, emphasizing the height and steepness. Clear blue sky is visible in the background, along with distant mountain peaks. The lighting is bright and directional, highlighting the texture of the rock and the physical exertion of the climber." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY3aPLpiJP5hwNuIr8CjvhoGd5v0B34fVeyAynqu7o4ooRfvm9m6LwdAL7VHcwa1Gij_Ten0GVbcSCf29wYfIE8UG7cLJC49iJu9IXVvvS3dvrGi1a6O8kFo_vn-Yjz9jlGTUgfIy-NL46oEZO_2D8LO8FJr3hot9t0Ntp2lPSdH1VFzW2tSSivpPiq4PZYAJePfM2__FbSZJMV5XYOVM_U_tw8A3PzDKD-nEPcE8WaEvz4ljb1LdwKg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-secondary text-white font-caption text-caption px-3 py-1 rounded-full uppercase tracking-wider font-bold">Hard</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-3 mb-3">
+<span class="text-3xl">🧗</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Escalada</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">Supere seus limites em paredões de rocha natural. Rotas para iniciantes e avançados, sempre com o melhor equipamento e instrutores focados em segurança.</p>
+<button class="w-full bg-secondary text-white font-label-bold text-label-bold py-3 rounded-lg hover:brightness-90 transition-all flex justify-center items-center gap-2">
+                        Saiba mais
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Trilhas Card -->
+<div class="bg-white rounded-[24px] shadow-ambient hover:shadow-ambient-hover transform hover:scale-[1.02] transition-all duration-300 flex flex-col group overflow-hidden border border-surface-container">
+<div class="relative h-64 w-full overflow-hidden rounded-t-card-top">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Two hikers walking along a scenic dirt trail winding through a dense, vibrant green forest. The sunlight filters beautifully through the canopy, creating a dappled light effect on the path. They are wearing sturdy hiking boots and backpacks, looking out towards a distant scenic overlook visible through a gap in the trees. The atmosphere is peaceful, adventurous, and deeply connected to nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf67V71a1CiMPj2jTSnwIHABAb-tlf3-AdpRm9k1J09L_dXmePuD6hXC2cD9WIpT2rzvcvQm_FKNzDS9bRrgtKAvKCB_T5YunOXRiU5KZmtFt2WwUpiddVq4VKEG5DWsPBvzIqz4qg3Amuwc_swldBLoxjTG5F6XZK1NoztfamNTn0HVBp2HvS_NJ2b5SPB1SqvYH5d_KaGIHb1DHuMdx5uJ5g99OaC2yUGaakdB8Qc0F8QiN-bAdg5A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-surface-tint text-white font-caption text-caption px-3 py-1 rounded-full uppercase tracking-wider font-bold">Moderate</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-3 mb-3">
+<span class="text-3xl">🥾</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Trilhas</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">Explore a flora e fauna local em caminhadas imersivas. Roteiros guiados que levam a cachoeiras escondidas e mirantes com vistas espetaculares.</p>
+<button class="w-full bg-secondary text-white font-label-bold text-label-bold py-3 rounded-lg hover:brightness-90 transition-all flex justify-center items-center gap-2">
+                        Saiba mais
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Montanhismo Card -->
+<div class="bg-white rounded-[24px] shadow-ambient hover:shadow-ambient-hover transform hover:scale-[1.02] transition-all duration-300 flex flex-col group overflow-hidden border border-surface-container">
+<div class="relative h-64 w-full overflow-hidden rounded-t-card-top">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A dramatic wide shot of a mountaineer standing on a high, rocky summit looking out over a vast mountain range above the clouds. The mountaineer has a heavy pack, trekking poles, and warm expedition gear. The sky is a brilliant, crisp blue, and the surrounding peaks are rugged and dramatic. The scene conveys a profound sense of achievement, awe, and the extreme scale of the natural environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIsw3SMSIMJpw9hM4oOalwrIn8QV3iiJ9m1gwQMSdsxkGG0I3jgeKywXGxELEMVmY25QwGMb-GrUfhcepCRLeZGKJhYLdo8Ri7EKFwSsX6PBoMUJGryNPeJNv1y84VYHVCLjTGNHJhUEL7_A3ooez5tPHi6rnYsVwUbwJWwX_GYRzVx3jOOCVLRKRceLh2UzWHFzcbM_iKzyQfT5ON1ZMIxzU6e9y2X6A5-ZGKeWt2zhQww9-tM3hFlg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-secondary text-white font-caption text-caption px-3 py-1 rounded-full uppercase tracking-wider font-bold">Hard</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center gap-3 mb-3">
+<span class="text-3xl">🏔️</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Montanhismo</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-1">Expedições para alcançar os picos mais altos. Uma jornada de superação física e mental, recompensada com panoramas inesquecíveis acima das nuvens.</p>
+<button class="w-full bg-secondary text-white font-label-bold text-label-bold py-3 rounded-lg hover:brightness-90 transition-all flex justify-center items-center gap-2">
+                        Saiba mais
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="w-full mt-stack-lg bg-tertiary dark:bg-tertiary-container text-tertiary-fixed dark:text-tertiary-fixed-dim font-caption text-caption">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-stack-lg py-stack-md max-w-container-max mx-auto items-center">
+<div class="flex flex-col gap-2">
+<span class="font-headline-sm text-headline-sm text-tertiary-fixed">RioMonte Aventura</span>
+<p class="text-tertiary-fixed/80 max-w-xs">Especialistas em criar momentos inesquecíveis em meio à natureza com segurança de nível internacional.</p>
+</div>
+<div class="flex flex-col md:items-center gap-2">
+<span class="font-label-bold text-label-bold text-tertiary-fixed mb-2">Nossas Redes</span>
+<div class="flex flex-wrap gap-4">
+<a class="text-tertiary-fixed/80 hover:text-secondary-fixed hover:opacity-80 transition-colors focus:ring-2 focus:ring-secondary rounded p-1" href="#">Instagram</a>
+<a class="text-tertiary-fixed/80 hover:text-secondary-fixed hover:opacity-80 transition-colors focus:ring-2 focus:ring-secondary rounded p-1" href="#">Facebook</a>
+<a class="text-tertiary-fixed/80 hover:text-secondary-fixed hover:opacity-80 transition-colors focus:ring-2 focus:ring-secondary rounded p-1" href="#">WhatsApp</a>
+<a class="text-tertiary-fixed/80 hover:text-secondary-fixed hover:opacity-80 transition-colors focus:ring-2 focus:ring-secondary rounded p-1" href="#">YouTube</a>
+</div>
+</div>
+<div class="md:text-right mt-4 md:mt-0 text-tertiary-fixed/60">
+<p>© 2024 RioMonte Turismo de Aventura. Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple drawer logic
+        const openBtn = document.getElementById('open-menu');
+        const closeBtn = document.getElementById('close-menu');
+        const overlay = document.getElementById('mobile-menu-overlay');
+        const drawer = document.getElementById('drawer');
+
+        function openDrawer() {
+            overlay.classList.remove('hidden');
+            // Slight delay to allow display block to apply before transition
+            setTimeout(() => {
+                overlay.classList.remove('opacity-0');
+                drawer.classList.remove('-translate-x-full');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDrawer() {
+            overlay.classList.add('opacity-0');
+            drawer.classList.add('-translate-x-full');
+            setTimeout(() => {
+                overlay.classList.add('hidden');
+            }, 300); // match duration
+            document.body.style.overflow = '';
+        }
+
+        openBtn.addEventListener('click', openDrawer);
+        closeBtn.addEventListener('click', closeDrawer);
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) {
+                closeDrawer();
+            }
+        });
+    </script>
+</body></html>

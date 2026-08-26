@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contato - RioMonte Aventura</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#1c1c16",
+                      "secondary-fixed": "#ffdbcc",
+                      "surface-container": "#ffe9e5",
+                      "surface-container-high": "#ffe2dd",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#422a26",
+                      "inverse-primary": "#a1d494",
+                      "primary-fixed-dim": "#a1d494",
+                      "surface-container-low": "#fff0ee",
+                      "surface-tint": "#3b6934",
+                      "primary-container": "#2d5a27",
+                      "on-secondary-fixed": "#351000",
+                      "on-secondary-container": "#5f2200",
+                      "primary": "#154212",
+                      "error-container": "#ffdad6",
+                      "background": "#fff8f6",
+                      "on-primary-container": "#9dd090",
+                      "primary-fixed": "#bcf0ae",
+                      "surface-variant": "#ffdad4",
+                      "tertiary": "#3a3933",
+                      "tertiary-fixed-dim": "#c9c6bd",
+                      "on-primary-fixed-variant": "#23501e",
+                      "on-secondary-fixed-variant": "#7b2f00",
+                      "on-primary-fixed": "#002201",
+                      "on-secondary": "#ffffff",
+                      "surface": "#fff8f6",
+                      "on-surface-variant": "#42493e",
+                      "secondary-fixed-dim": "#ffb694",
+                      "outline-variant": "#c2c9bb",
+                      "surface-container-highest": "#ffdad4",
+                      "on-tertiary-fixed-variant": "#484740",
+                      "error": "#ba1a1a",
+                      "outline": "#72796e",
+                      "on-tertiary-container": "#c5c2b9",
+                      "on-primary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-bright": "#fff8f6",
+                      "tertiary-fixed": "#e5e2d9",
+                      "tertiary-container": "#515049",
+                      "on-background": "#2b1613",
+                      "secondary-container": "#ff7528",
+                      "secondary": "#a14000",
+                      "inverse-on-surface": "#ffedea",
+                      "on-surface": "#2b1613",
+                      "surface-dim": "#f8d1cb",
+                      "on-tertiary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "32px",
+                      "container-max": "1280px",
+                      "margin-mobile": "16px",
+                      "stack-sm": "12px",
+                      "gutter": "24px",
+                      "stack-lg": "64px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-bold": [
+                              "Hanken Grotesk"
+                      ],
+                      "caption": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "56px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "caption": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.on-background'); }
+        .nav-drawer-overlay { display: none; }
+        .nav-drawer-overlay.active { display: block; }
+        .nav-drawer { transform: translateX(-100%); transition: transform 0.3s ease-in-out; }
+        .nav-drawer.active { transform: translateX(0); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased font-body-md min-h-screen flex flex-col pt-[80px]">
+<header class="fixed top-0 w-full z-50 bg-surface/70 dark:bg-surface-dim/70 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-stack-lg py-stack-sm max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary p-2 active:scale-95 transition-transform duration-200" id="mobile-menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-headline-md text-headline-md font-bold text-secondary dark:text-secondary-fixed">RioMonte</span>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold" href="#">Início</a>
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold" href="#">Atividades</a>
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold" href="#">Sobre nós</a>
+<a class="text-on-surface dark:text-on-surface-variant hover:text-secondary transition-colors font-label-bold text-label-bold" href="#">Segurança</a>
+<a class="text-secondary dark:text-secondary-fixed font-bold border-b-2 border-secondary font-label-bold text-label-bold pb-1" href="#">Contato</a>
+</nav>
+<button class="hidden md:flex items-center gap-2 bg-secondary text-on-secondary px-6 py-3 rounded-lg font-label-bold text-label-bold hover:bg-secondary/90 transition-colors active:scale-95">
+                Reservar
+            </button>
+</div>
+</header>
+<div class="nav-drawer-overlay fixed inset-0 bg-on-background/50 z-50" id="drawer-overlay">
+<aside class="nav-drawer bg-surface dark:bg-surface-dim shadow-xl h-full w-72 rounded-r-xl flex flex-col py-stack-md absolute left-0 top-0" id="nav-drawer">
+<div class="px-6 mb-8 flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm font-bold text-secondary">RioMonte Aventura</span>
+<button class="p-2 text-on-surface-variant rounded-full hover:bg-surface-container-highest transition-colors active:scale-98 duration-150" id="close-menu-btn">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-2 flex-grow">
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all font-label-bold text-label-bold hover:bg-surface-container-highest active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>Início
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all font-label-bold text-label-bold hover:bg-surface-container-highest active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="landscape">landscape</span>Atividades
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all font-label-bold text-label-bold hover:bg-surface-container-highest active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="info">info</span>Sobre nós
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container px-4 py-3 mx-2 rounded-full flex items-center gap-4 transition-all font-label-bold text-label-bold hover:bg-surface-container-highest active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="gpp_good">gpp_good</span>Segurança
+                </a>
+<a class="bg-secondary-container text-on-secondary-container rounded-full mx-2 px-4 py-3 flex items-center gap-4 font-label-bold text-label-bold active:scale-98 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="mail" style="font-variation-settings: 'FILL' 1;">mail</span>Contato
+                </a>
+</nav>
+</aside>
+</div>
+<main class="flex-grow flex flex-col w-full max-w-container-max mx-auto px-margin-mobile md:px-stack-lg py-stack-lg gap-stack-lg">
+<section class="text-center md:text-left max-w-3xl">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Entre em Contato</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Estamos prontos para planejar sua próxima aventura. Fale conosco para tirar dúvidas, solicitar orçamentos ou reservar sua experiência.</p>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-6 md:p-8 shadow-[0_4px_20px_rgba(62,39,35,0.05)] border border-outline/10">
+<form action="#" class="flex flex-col gap-6" method="POST">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-bold text-label-bold text-on-surface" for="nome">Nome</label>
+<input class="w-full bg-surface-container-lowest border border-outline/20 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary transition-shadow" id="nome" name="nome" placeholder="Seu nome completo" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-bold text-label-bold text-on-surface" for="email">E-mail</label>
+<input class="w-full bg-surface-container-lowest border border-outline/20 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary transition-shadow" id="email" name="email" placeholder="seu@email.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-bold text-label-bold text-on-surface" for="assunto">Assunto</label>
+<select class="w-full bg-surface-container-lowest border border-outline/20 rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary transition-shadow appearance-none" id="assunto" name="assunto">
+<option value="">Selecione um assunto</option>
+<option value="duvida">Dúvidas Gerais</option>
+<option value="reserva">Reservas</option>
+<option value="parceria">Parcerias</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-bold text-label-bold text-on-surface" for="mensagem">Mensagem</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline/20 rounded-lg px-4 py-3 text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary transition-shadow resize-y" id="mensagem" name="mensagem" placeholder="Como podemos ajudar?" rows="5"></textarea>
+</div>
+<button class="self-start mt-2 bg-secondary text-on-secondary font-label-bold text-label-bold px-8 py-4 rounded-lg hover:bg-secondary/90 transition-all active:translate-y-0.5 shadow-sm" type="submit">
+                        Fale com a RioMonte
+                    </button>
+</form>
+</div>
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container p-6 rounded-xl flex flex-col gap-3 hover:scale-[1.02] transition-transform">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+</div>
+<h3 class="font-label-bold text-label-bold text-on-surface">WhatsApp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">+55 (21) 99999-0000</p>
+</div>
+<div class="bg-surface-container p-6 rounded-xl flex flex-col gap-3 hover:scale-[1.02] transition-transform">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<h3 class="font-label-bold text-label-bold text-on-surface">E-mail</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">contato@riomonte.com</p>
+</div>
+<div class="bg-surface-container p-6 rounded-xl flex flex-col gap-3 hover:scale-[1.02] transition-transform sm:col-span-2">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<h3 class="font-label-bold text-label-bold text-on-surface">Localização</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Estrada do Parque Nacional, 1500<br/>Teresópolis - RJ, 25950-000</p>
+</div>
+</div>
+<div class="w-full h-64 bg-surface-container-high rounded-xl overflow-hidden relative shadow-sm border border-outline/10 group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-quality, professional photograph of a rustic yet modern adventure tourism headquarters located at the base of lush, green mountains. The building features natural wood accents and large glass windows reflecting the bright, clear sky. In the foreground, specialized off-road vehicles are parked neatly on a gravel driveway. The lighting is sunny and inviting, highlighting the earthy brown and vibrant green tones of the surrounding landscape, perfectly capturing a reliable and exciting outdoor brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANZQLRzK184608DNivQnylgo93iVrmKuV1ZvBpej_lmwuRB22uQrvjmvyFjBWT-mtxpDn115fMFlrssN8S1KpPX4q38jh_WHA5m_5ocYG8Zvm6VgkeCHKm3emVWAcRhZipbej-zmLOSrRxv1zPHC-rKFLSOjNGtGNincedwbVZVCcqxBH3URzAZb_62El4nOm41RPfNKroZ1k99sMDdZruKhMlTP6tHgAQ7gnRz3FazyZBDiXpBnQQ1g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+<span class="text-white font-label-bold text-label-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+                            Sede Administrativa
+                        </span>
+</div>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<span class="font-label-bold text-label-bold text-on-surface-variant">Siga-nos:</span>
+<a class="w-10 h-10 rounded-full bg-surface-container border border-outline/20 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container border border-outline/20 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="thumb_up">thumb_up</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container border border-outline/20 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="play_arrow">play_arrow</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="w-full mt-stack-lg bg-tertiary dark:bg-tertiary-container grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-mobile md:px-stack-lg py-stack-md max-w-container-max mx-auto">
+<div class="flex flex-col gap-4">
+<span class="font-headline-sm text-headline-sm text-tertiary-fixed">RioMonte Aventura</span>
+<p class="font-caption text-caption text-tertiary-fixed/80">© 2024 RioMonte Turismo de Aventura. Todos os direitos reservados.</p>
+</div>
+<div class="md:col-span-2 flex flex-wrap gap-x-8 gap-y-4 md:justify-end items-center">
+<a class="font-caption text-caption text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors hover:opacity-80 focus:ring-2 focus:ring-secondary outline-none rounded px-1 py-0.5" href="#">Instagram</a>
+<a class="font-caption text-caption text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors hover:opacity-80 focus:ring-2 focus:ring-secondary outline-none rounded px-1 py-0.5" href="#">Facebook</a>
+<a class="font-caption text-caption text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors hover:opacity-80 focus:ring-2 focus:ring-secondary outline-none rounded px-1 py-0.5" href="#">WhatsApp</a>
+<a class="font-caption text-caption text-tertiary-fixed/80 hover:text-secondary-fixed transition-colors hover:opacity-80 focus:ring-2 focus:ring-secondary outline-none rounded px-1 py-0.5" href="#">YouTube</a>
+</div>
+</footer>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const closeBtn = document.getElementById('close-menu-btn');
+            const overlay = document.getElementById('drawer-overlay');
+            const drawer = document.getElementById('nav-drawer');
+
+            function toggleMenu() {
+                overlay.classList.toggle('active');
+                drawer.classList.toggle('active');
+            }
+
+            mobileBtn.addEventListener('click', toggleMenu);
+            closeBtn.addEventListener('click', toggleMenu);
+            overlay.addEventListener('click', (e) => {
+                if(e.target === overlay) toggleMenu();
+            });
+        });
+    </script>
+</body></html>
